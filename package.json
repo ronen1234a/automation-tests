@@ -1,0 +1,33 @@
+{
+  "name": "automation-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright + TypeScript E2E automation suite: page objects as fixtures, typed test data, network stubbing, fake timers and API contract tests",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ronen1234a/automation-tests.git"
+  },
+  "license": "UNLICENSED",
+  "keywords": [
+    "playwright",
+    "typescript",
+    "e2e",
+    "test-automation",
+    "page-object-model"
+  ],
+  "scripts": {
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --project=chromium --headed",
+    "test:api": "playwright test --project=api",
+    "test:network": "playwright test tests/06-network",
+    "report": "playwright show-report",
+    "typecheck": "tsc -p ."
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
+  }
+}

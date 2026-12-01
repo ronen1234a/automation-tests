@@ -1,0 +1,82 @@
+{
+  "buttons": {
+    "click": "לחיצה רגילה",
+    "doubleClick": "לחיצה כפולה",
+    "rightClick": "לחיצה ימנית",
+    "disabledClicked": "הכפתור נלחץ!"
+  },
+  "inputs": {
+    "numberRangeError": "המספר חייב להיות בין 1 ל-100",
+    "showPassword": "הצג",
+    "hidePassword": "הסתר"
+  },
+  "login": {
+    "welcome": "ברוך הבא, admin!",
+    "missingFields": "יש למלא שם משתמש וסיסמה",
+    "wrongCredentials": "שם משתמש או סיסמה שגויים (ניסיון {n} מתוך 3)",
+    "locked": "החשבון ננעל לאחר 3 ניסיונות כושלים",
+    "loggedOut": "התנתקת בהצלחה"
+  },
+  "productForm": {
+    "success": "המוצר \"{name}\" נוצר בהצלחה!",
+    "required": {
+      "product-name": "שם מוצר הוא שדה חובה",
+      "sku": "מק\"ט הוא שדה חובה",
+      "price": "מחיר הוא שדה חובה",
+      "quantity": "כמות היא שדה חובה",
+      "category": "יש לבחור קטגוריה",
+      "condition": "יש לבחור מצב מוצר",
+      "confirm": "יש לאשר שהפרטים נכונים"
+    }
+  },
+  "selection": {
+    "noFruits": "כלום",
+    "allFruits": "תפוח, בננה, תפוז, ענבים"
+  },
+  "todo": {
+    "emptyError": "לא ניתן להוסיף משימה ריקה",
+    "duplicateError": "המשימה כבר קיימת"
+  },
+  "dialogs": {
+    "alertText": "זוהי הודעת Alert",
+    "alertClosed": "ה-Alert נסגר",
+    "confirmText": "האם לאשר?",
+    "confirmAccepted": "בחרת: אישור",
+    "confirmDismissed": "בחרת: ביטול",
+    "promptAnswered": "הזנת: {value}",
+    "promptCancelled": "הפרומפט בוטל",
+    "modalConfirmed": "אושר",
+    "modalConfirmedWithNote": "אושר עם הערה: {note}",
+    "modalCancelled": "בוטל",
+    "modalClosedX": "נסגר ב-X",
+    "modalClosedEscape": "נסגר ב-Escape",
+    "modalClosedOutside": "נסגר בלחיצה מחוץ לחלון"
+  },
+  "async": {
+    "loaded": "הנתונים נטענו בהצלחה!",
+    "delayed": "הופעתי אחרי 5 שניות!",
+    "waiting": "ממתין...",
+    "randomDone": "הסתיים אחרי {s} שניות",
+    "clickedLater": "נלחצתי!"
+  },
+  "storage": {
+    "saved": "נשמר: {value}",
+    "loaded": "נטען: {value}",
+    "empty": "אין ערך שמור",
+    "cleared": "נוקה",
+    "cookieCreated": "Cookie נוצר: practiceCookie=hello123"
+  },
+  "api": {
+    "loadedMany": "נטענו {n} פוסטים",
+    "loadedOne": "הפוסט נטען",
+    "missingId": "יש להזין מזהה פוסט",
+    "notFound": "שגיאה: פוסט לא נמצא (404)",
+    "httpError": "שגיאה: HTTP {status}",
+    "created": "פוסט נוצר בהצלחה, מזהה: {id}"
+  },
+  "misc": {
+    "toast": "הפעולה בוצעה בהצלחה!",
+    "shadowClicked": "נלחץ!",
+    "scrollClicked": "נלחץ הכפתור שבתחתית התיבה"
+  }
+}

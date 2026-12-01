@@ -1,0 +1,5 @@
+{
+  "admin": { "username": "admin", "password": "1234" },
+  "wrongPassword": { "username": "admin", "password": "0000" },
+  "unknownUser": { "username": "ghost", "password": "1234" }
+}
